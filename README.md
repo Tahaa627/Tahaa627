@@ -1,6 +1,6 @@
-# GitHub Profile README Introduction
+# GitHub Profile Introduction
 
-Hi, I'm **[Muhammad Taha]** 👋
+Hi, I'm **Muhammad Taha** 
 
 I'm a Software Engineering student passionate about building modern, scalable, and user-friendly applications. I enjoy turning ideas into real-world projects while continuously learning new technologies.
 

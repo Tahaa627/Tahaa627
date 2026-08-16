@@ -1,8 +1,8 @@
-# GitHub Profile Introduction
+# Introduction
 
 Hi, I'm **Muhammad Taha** 
 
-I'm a Software Engineering student passionate about building modern, scalable, and user-friendly applications. I enjoy turning ideas into real-world projects while continuously learning new technologies.
+I'm a **Software Engineering** student passionate about building modern, scalable, and user-friendly applications. I enjoy turning ideas into real-world projects while continuously learning new technologies.
 
 ### 🚀 What I work with
 
@@ -10,7 +10,7 @@ I'm a Software Engineering student passionate about building modern, scalable, a
 * Django & FastAPI
 * React & TypeScript
 * REST APIs
-* SQL & PostgreSQL
+* MySQL & PostgreSQL
 * Git & GitHub
 
 ### 💻 What you'll find here
